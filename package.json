@@ -1,0 +1,80 @@
+{
+  "name": "@koosco/mdb",
+  "version": "1.0.0",
+  "description": "A comprehensive database management CLI tool for MariaDB, MySQL, and PostgreSQL",
+  "type": "module",
+  "main": "./dist/main.cjs",
+  "module": "./dist/main.mjs",
+  "types": "./dist/main.d.ts",
+  "bin": {
+    "mdb": "./dist/main.cjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/main.d.ts",
+      "import": "./dist/main.mjs",
+      "require": "./dist/main.cjs"
+    }
+  },
+  "keywords": [
+    "database",
+    "cli",
+    "mariadb",
+    "mysql",
+    "postgresql",
+    "db-management",
+    "database-tool",
+    "sql",
+    "database-cli",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/koosco/manage_db.git"
+  },
+  "homepage": "https://github.com/koosco/manage_db#readme",
+  "bugs": {
+    "url": "https://github.com/koosco/manage_db/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "koosco",
+  "license": "MIT",
+  "dependencies": {
+    "@types/ssh2": "^1.15.5",
+    "mariadb": "^3.4.5",
+    "mysql2": "^3.6.5",
+    "pg": "^8.11.3",
+    "read": "^4.1.0",
+    "ssh2": "^1.17.0",
+    "winston": "^3.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/pg": "^8.10.0",
+    "@types/read": "^0.0.32",
+    "@types/winston": "^2.4.4",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "eslint": "^9.36.0",
+    "eslint-plugin-unused-imports": "^4.2.0",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsup src/main.ts --format cjs,esm --dts --sourcemap --out-dir dist",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/main.cjs",
+    "dev": "ts-node src/main.ts",
+    "format": "prettier --write \"src/**/*.ts\" \"*.json\" \"*.md\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"*.json\" \"*.md\""
+  }
+}

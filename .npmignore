@@ -1,0 +1,49 @@
+# Source files
+src/
+tsconfig.json
+
+# Development files
+.vscode/
+.idea/
+
+# Build artifacts
+*.tsbuildinfo
+
+# Testing
+test/
+tests/
+*.test.js
+*.test.ts
+
+# Documentation source
+docs/
+
+# Examples and demos
+examples/
+demo/
+
+# Development configs
+.eslintrc*
+.prettierrc*
+jest.config.*
+
+# Environment files
+.env*
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Coverage reports
+coverage/
+
+# Node modules (included by default but explicit)
+node_modules/

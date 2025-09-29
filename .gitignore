@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env & config
+.env
+config.json
+
+# Test coverage / reports
+coverage/
+*.lcov
+
+# Package tarballs (npm pack)
+*.tgz
+
+# Misc
+tmp/
